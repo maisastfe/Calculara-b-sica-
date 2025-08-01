@@ -1,0 +1,47 @@
+body {
+    background-color: #ffe6f0; /* rosa claro */
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 50px;
+  }
+  
+  h1 {
+    color: #cc0066; /* rosa escuro */
+  }
+  
+  label {
+    color: #cc0066;
+    font-weight: bold;
+  }
+  
+  input {
+    padding: 10px;
+    border: 2px solid #cc0066;
+    border-radius: 5px;
+    width: 200px;
+    color: #cc0066;
+    font-size: 16px;
+  }
+  
+  button {
+    margin: 10px 5px;
+    padding: 10px 20px;
+    background-color: #ff99cc;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  button:hover {
+    background-color: #cc0066;
+  }
+  
+  #Resultado {
+    margin-top: 20px;
+    font-size: 20px;
+    color: #cc0066;
+    font-weight: bold;
+  }
